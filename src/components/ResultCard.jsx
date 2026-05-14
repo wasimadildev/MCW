@@ -74,7 +74,7 @@ export default function ResultCard({ result, onOpenModal }) {
           </div>
           <div>
             <h2 className="text-xl font-bold text-white">Property Estimation</h2>
-            <p className="text-sm text-slate-400">AI-powered pricing result</p>
+            <p className="text-sm text-slate-400">pricing result</p>
           </div>
         </div>
         <span className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border ${confidence.color}`}>
