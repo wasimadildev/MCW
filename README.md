@@ -1,17 +1,74 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+## 👨‍💻 Task Distribution
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Team Member | Assigned Components | Responsibilities |
+|-------------|---------------------|------------------|
+| **Waseem Adil** | App.jsx, Project Setup, Integration | Overall architecture, State management, Component integration, Final testing |
+| **Saqib Khan** | PriceForm.jsx, PriceChart.jsx | Input form design, Pricing algorithm logic, Chart.js implementation, Data visualization |
+| **Zoib Ali** | ResultCard.jsx, SummaryModal.jsx | Result display component, Modal system, Tax calculation, Currency conversion |
 
-## React Compiler
+### Collaboration Points:
+- Daily standups during development
+- Code review before final submission
+- Shared component library and styling
+- Git/GitHub for version control
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ⚙️ How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# MCW
+### Step 1: User Input (Saqib's Component)
+User enters the following property details:
+- City / Area selection
+- Property size (Marla)
+- Number of bedrooms & bathrooms
+- Property age (slider input)
+
+### Step 2: Price Calculation Engine (Saqib + Waseem)
+The system calculates:
+- Base price per Marla = 5,000,000 PKR
+- Room-based adjustments (+5% for >3 bedrooms)
+- Age-based depreciation (-10% for age >10 years)
+- Land vs construction cost split (60% / 40%)
+
+### Step 3: Result Dashboard (Zoib's Component)
+Displays:
+- Estimated property value
+- Breakdown summary
+- Visual pie chart (from Saqib)
+
+### Step 4: Advanced Summary Modal (Zoib's Component)
+Triggered after calculation, shows:
+- Tax breakdown (2% Transfer + 1% Agency fees)
+- Grand total calculation
+- Multi-currency conversion
+
+---
+
+## 🎨 UI/UX Highlights
+
+- Modern dashboard design
+- Clean professional aesthetic
+- Smooth transitions and hover effects
+- Responsive grid system
+- Card-based layout
+- Mobile-first design approach
+- Loading states and feedback
+
+---
+
+## 🔧 Setup Instructions
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn package manager
+- Git (for version control)
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/your-team/real-estate-estimator.git
+cd real-estate-estimator

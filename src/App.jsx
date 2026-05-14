@@ -23,7 +23,7 @@ function Navbar() {
         </div>
         <div className="hidden sm:flex items-center gap-1">
           <span className="text-xs text-slate-500 bg-white/[0.04] px-3 py-1.5 rounded-full border border-white/[0.06]">
-            AI-Powered
+        Real Estate Management & Analytics
           </span>
         </div>
       </div>
@@ -59,7 +59,7 @@ function Hero() {
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75" />
           <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500" />
         </span>
-        AI-Powered Real Estate Estimations
+        Real Estate Management & Analytics
       </motion.div>
 
       <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] mb-5">
@@ -116,6 +116,38 @@ export default function App() {
             </motion.div>
           )}
         </AnimatePresence>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.3, duration: 0.4 }}
+          className="flex justify-center pt-2 pb-4"
+        >
+          <motion.button
+            onClick={() => setShowModal(true)}
+            disabled={!result}
+            whileHover={result ? { scale: 1.02 } : {}}
+            whileTap={result ? { scale: 0.98 } : {}}
+            aria-disabled={!result}
+            className={`
+              w-full sm:w-auto px-8 h-12 rounded-xl font-medium text-sm
+              flex items-center justify-center gap-2.5
+              transition-all duration-200
+              ${!result
+                ? 'bg-slate-700/50 text-slate-400 opacity-50 cursor-not-allowed'
+                : 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg shadow-indigo-500/20 hover:shadow-xl hover:shadow-indigo-500/30'
+              }
+            `}
+          >
+            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" y1="13" x2="8" y2="13" />
+              <line x1="16" y1="17" x2="8" y2="17" />
+            </svg>
+            View Detailed Summary
+          </motion.button>
+        </motion.div>
       </main>
 
       <footer className="border-t border-white/[0.04] mt-16 sm:mt-24 py-8 text-center">
